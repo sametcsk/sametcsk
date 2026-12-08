@@ -34,7 +34,7 @@ Projelerimde yalnızca neyin işe yaradığını değil, neyin yaramadığını 
 | **[Kredi Kartı Dolandırıcılığı (Kaggle S6E11)](https://github.com/sametcsk/s6e11-credit-card-fraud)** | 700 bin işlemli, %1,67 dolandırıcılık oranlı sentetik veride ROC AUC optimizasyonu. | Veri üretecine dayalı 27 özellik, fold parmak iziyle doğrulanmış stacking, ablation ile sızıntı kontrolü, dürüst post-mortem |
 | **[Öğrenci Sağlık Riski (Kaggle S6E7)](https://github.com/sametcsk/student-health-risk-prediction)** | Üç sınıflı sağlık riski tahmini, Balanced Accuracy metriği. | İlk ~%5; sınıf bazlı recall ve public/private leaderboard riski analizi |
 | **[Türkiye EURO 2024 Analizi](https://github.com/sametcsk/turkiye-euro2024-analiz)** | StatsBomb olay verisiyle Türkiye'nin 5 maçında takım ve oyuncu analizi. | xG, şut profili, pas ağları ve pres analizi; bulguların net raporlanması |
-| **[Corrective RAG](https://github.com/sametcsk/CorrectiveRAGProject)** | LangGraph ile soru yönlendirme, belge değerlendirme, web araması yedeği ve cevap denetimi içeren RAG akışı. | LangGraph, LangChain, ChromaDB, Gemini, Tavily |
+| **[FinSim](https://github.com/sametcsk/yzta--bootcamp)** | YZTA Bootcamp takım projesi: gerçek Türkiye ekonomik verisiyle oyunlaştırılmış finansal simülasyon ve LLM ile davranışsal yanlılık raporları. | Veri/istatistiksel modelleme ve LLM entegrasyonu benim sorumluluğumdaydı: Gemini + LangChain çok ajanlı akış, RAG, hafıza ve güvenlik ajanı |
 | **[Futbolcu Reyting Tahmini](https://github.com/sametcsk/football-player-rating-prediction)** | Teknik ve fiziksel özelliklerden oyuncu genel puanı tahmini. | Hedef sızıntısı tespit edilip giderildi; FastAPI servisi; R² 0,806 |
 | **[Telco Churn](https://github.com/sametcsk/telco-churn-prediction)** | Telekom müşteri kaybı tahmini. | Eşik optimizasyonu ve SHAP ile yorumlanabilirlik |
 | **CureMenu** | Kullanıcı profiline göre kişiselleştirilmiş beslenme önerisi veren karar destek asistanı (kapalı repo). | FastAPI, LangGraph, ChromaDB RAG; JWT, prompt injection koruması ve güvenlik katmanları |
@@ -49,11 +49,6 @@ Projelerimde yalnızca neyin işe yaradığını değil, neyin yaramadığını 
 | **Model Değerlendirme** | Çapraz doğrulama, rolling-origin, sızıntı kontrolü, SHAP, ROC AUC, RMSE, MAPE |
 | **Üretken Yapay Zeka** | LangChain, LangGraph, RAG, ChromaDB, Gemini |
 | **Uygulama** | FastAPI, PyTorch, TensorFlow, Git/GitHub |
-
-## Şu Anda
-
-- Yeni mezun veri bilimci ve veri analisti rollerine başvuruyorum.
-- İlaç talep tahmini projesini tedavi grubu düzeyinde panel/hiyerarşik tahmine genişletmek (yol haritasında).
 
 ## İletişim
 
