@@ -2,9 +2,9 @@
 
 # Samet Coşkun
 
-### Veri Bilimi · Veri Analizi · Makine Öğrenmesi
+### Veri Bilimi · Makine Öğrenmesi · Ekonometri
 
-Veriyi yalnızca modellemekle değil; temizlemek, anlamlandırmak ve karar süreçlerinde
+Veriyi yalnızca modellemekle değil; toplamak, doğrulamak, anlamlandırmak ve karar süreçlerinde
 kullanılabilecek çıktılara dönüştürmekle ilgileniyorum.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bağlantı_Kur-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/samet-co%C5%9Fkun-4ab76b289)
@@ -15,40 +15,46 @@ kullanılabilecek çıktılara dönüştürmekle ilgileniyorum.
 
 ## Kısaca Ben
 
-Veri bilimi alanında kariyer hedefleyen ve mezuniyet sürecine yaklaşan bir Ekonometri öğrencisiyim. **Ekonometri altyapımın kazandırdığı güçlü istatistiksel ve nedensel bakış açısıyla**, verilerdeki sadece korelasyonları değil, arka plandaki dinamikleri de anlamaya çalışıyorum. Projelerimde keşifsel veri analizinden özellik mühendisliğine, model karşılaştırmadan sonuçların yorumlanmasına kadar uçtan uca bir çalışma düzeni (modüler kod mimarisi) kurmaya odaklanıyorum.
+Ankara Hacı Bayram Veli Üniversitesi Ekonometri bölümü son sınıf öğrencisiyim ve veri bilimi alanında çalışmak istiyorum. Ekonometri altyapım sayesinde bir modelin skoruna olduğu kadar, **doğrulamanın güvenilir olup olmadığına, sızıntı (leakage) bulunup bulunmadığına ve sonucun istatistiksel olarak anlamlı olup olmadığına** da bakıyorum.
 
-Özellikle sınıflandırma, regresyon, zaman serileri, dengesiz veri problemleri, öneri sistemleri ve Üretken Yapay Zeka (GenAI) üzerinde çalışıyorum. Amacım yalnızca yüksek bir skor elde etmek değil; kurulan modelin hangi problemi çözdüğünü, nasıl değerlendirildiğini ve hangi sınırlılıklara sahip olduğunu açık biçimde göstermek.
+Projelerimde yalnızca neyin işe yaradığını değil, neyin yaramadığını ve sonuçların sınırlılıklarını da açıkça yazıyorum.
+
+## Öne Çıkanlar
+
+- **Kaggle Playground S6E7:** 3.355 takım arasında **173.** (ilk ~%5)
+- **Kaggle Playground S6E11:** private leaderboard'da 3.769 sıra arasında **359.** (ilk ~%10)
+- **YZTA Datathon:** 135 takım arasında **15.**
+- Yapay Zeka ve Teknoloji Akademisi Veri Bilimi Eğitim Programı mezunu
 
 ## Seçilmiş Projeler
 
 | Proje | Problem ve Yaklaşım | Öne Çıkan Nokta |
 | :--- | :--- | :--- |
-| **[CureMenu (RAG & LangGraph)](https://github.com/sametcsk/CureMenu)** | Kullanıcı profiline göre akıllı beslenme tavsiyeleri veren yapay zeka destekli prototip. | Üretken Yapay Zeka (GenAI), RAG mimarisi, kural tabanlı güvenlik |
-| **[Telco Churn Prediction](https://github.com/sametcsk/telco-churn-prediction)** | Telekomünikasyon sektöründe müşteri kaybı tahmini. | Eşik (threshold) optimizasyonu ve SHAP değerleri ile model yorumlanabilirliği |
-| **[Credit Card Fraud (SMOTE)](https://github.com/sametcsk/credit-card-fraud-smote-analysis)** | Aşırı dengesiz (imbalanced) veri setlerinde kredi kartı dolandırıcılığının tespiti. | SMOTE tekniği, AUPRC metriği ile çoklu model karşılaştırması |
-| **[Bilişsel Skor Tahmini](https://github.com/sametcsk/yzta-datathon-cognitive-score)** | Tablosal veriden bilişsel skor tahmini için farklı model ve birleştirme yöntemlerinin karşılaştırılması. | Datathon'da 135 takım arasında 15. sıra, Optuna ile optimizasyon |
-| **[İstanbul Trafik Tahmini](https://github.com/sametcsk/istanbul-traffic-forecasting)** | Aylık trafik verilerindeki zamansal örüntülerin incelenmesi ve kısa vadeli tahmin yaklaşımı. | **8.2M+ satır büyük veri hacmi**, zaman serisi, LSTM/GRU |
-| **[Futbolcu Reyting Tahmini](https://github.com/sametcsk/football-player-rating-prediction)** | Teknik ve fiziksel oyuncu özelliklerinden genel performans puanı tahmini. | Tekrarlanabilir eğitim, FastAPI entegrasyonu, **R²: 0,806** |
-| **[Hybrid Recommendation Engine](https://github.com/sametcsk/Hybrid-Ensemble-Recommendation-Engine)** | İşbirlikçi (collaborative) ve içerik tabanlı filtrelemeyi birleştiren kişiselleştirilmiş öneri sistemi. | Kullanıcı-ürün matrisleri, hibrit sistem mimarisi |
-
+| **[İlaç Talep Tahmini](https://github.com/sametcsk/ilac-talep-tahmini)** | Türkiye ilaç pazarının aylık hacim ve değer serisini takvim ve makro değişkenlerle modelleme. Veri, İEİS raporlarından çıkarılıp çapraz kontrollerle doğrulandı. | OLS/SARIMAX ile Ridge/LightGBM aynı rolling-origin protokolünde; Diebold–Mariano testi; avro değeri güncellemeleri için olay çalışması |
+| **[Kredi Kartı Dolandırıcılığı (Kaggle S6E11)](https://github.com/sametcsk/s6e11-credit-card-fraud)** | 700 bin işlemli, %1,67 dolandırıcılık oranlı sentetik veride ROC AUC optimizasyonu. | Veri üretecine dayalı 27 özellik, fold parmak iziyle doğrulanmış stacking, ablation ile sızıntı kontrolü, dürüst post-mortem |
+| **[Öğrenci Sağlık Riski (Kaggle S6E7)](https://github.com/sametcsk/student-health-risk-prediction)** | Üç sınıflı sağlık riski tahmini, Balanced Accuracy metriği. | İlk ~%5; sınıf bazlı recall ve public/private leaderboard riski analizi |
+| **[Türkiye EURO 2024 Analizi](https://github.com/sametcsk/turkiye-euro2024-analiz)** | StatsBomb olay verisiyle Türkiye'nin 5 maçında takım ve oyuncu analizi. | xG, şut profili, pas ağları ve pres analizi; bulguların net raporlanması |
+| **[Corrective RAG](https://github.com/sametcsk/CorrectiveRAGProject)** | LangGraph ile soru yönlendirme, belge değerlendirme, web araması yedeği ve cevap denetimi içeren RAG akışı. | LangGraph, LangChain, ChromaDB, Gemini, Tavily |
+| **[Futbolcu Reyting Tahmini](https://github.com/sametcsk/football-player-rating-prediction)** | Teknik ve fiziksel özelliklerden oyuncu genel puanı tahmini. | Hedef sızıntısı tespit edilip giderildi; FastAPI servisi; R² 0,806 |
+| **[Telco Churn](https://github.com/sametcsk/telco-churn-prediction)** | Telekom müşteri kaybı tahmini. | Eşik optimizasyonu ve SHAP ile yorumlanabilirlik |
+| **CureMenu** | Kullanıcı profiline göre kişiselleştirilmiş beslenme önerisi veren karar destek asistanı (kapalı repo). | FastAPI, LangGraph, ChromaDB RAG; JWT, prompt injection koruması ve güvenlik katmanları |
 
 ## Yetkinlikler
 
 | Alan | Araçlar ve Yöntemler |
 | :--- | :--- |
-| **Veri Analizi & İstatistik** | Python, Pandas, NumPy, SQL, Jupyter Notebook, İstatistiksel Analiz (Ekonometri) |
-| **Görselleştirme** | Matplotlib, Seaborn |
-| **Makine Öğrenmesi** | scikit-learn, XGBoost, CatBoost, LightGBM, model seçimi, hiperparametre optimizasyonu |
-| **Derin Öğrenme & AI** | TensorFlow, RAG (Retrieval-Augmented Generation), LangChain, LangGraph |
-| **Model Değerlendirme** | MAE, RMSE, R², Precision, Recall, F1, SHAP, çapraz doğrulama (Cross-Validation) |
-| **Uygulama & Mimarî** | Modüler script yapısı (src/), FastAPI, Git/GitHub, tekrarlanabilir eğitim akışları |
+| **İstatistik & Ekonometri** | Regresyon, zaman serisi (SARIMAX, durağanlık testleri), olay çalışması, HAC standart hataları, Diebold–Mariano testi |
+| **Veri Analizi** | Python, Pandas, NumPy, SQL, Matplotlib, Seaborn |
+| **Makine Öğrenmesi** | scikit-learn, LightGBM, XGBoost, CatBoost, AutoGluon, Optuna, stacking/ensemble |
+| **Model Değerlendirme** | Çapraz doğrulama, rolling-origin, sızıntı kontrolü, SHAP, ROC AUC, RMSE, MAPE |
+| **Üretken Yapay Zeka** | LangChain, LangGraph, RAG, ChromaDB, Gemini |
+| **Uygulama** | FastAPI, PyTorch, TensorFlow, Git/GitHub |
 
 ## Şu Anda
 
-- Veri analisti ve yeni mezun veri bilimci rollerine hazırlanıyorum.
-- Projelerimi yeniden üretilebilirlik, temiz kod mimarisi ve iş problemi odağında geliştiriyorum.
-- Ekonometri altyapımı kullanarak, veriden elde edilen içgörülerin nedenselliğini analiz etme becerilerimi derinleştiriyorum.
+- Yeni mezun veri bilimci ve veri analisti rollerine başvuruyorum.
+- İlaç talep tahmini projesini tedavi grubu düzeyinde panel/hiyerarşik tahmine genişletmek (yol haritasında).
 
 ## İletişim
 
-Projeler, staj ve yeni mezun fırsatları için [LinkedIn](https://www.linkedin.com/in/samet-co%C5%9Fkun-4ab76b289) veya [E-posta](mailto:sametcoskun19@hotmail.com) üzerinden benimle iletişime geçebilirsiniz.
+İş fırsatları için [LinkedIn](https://www.linkedin.com/in/samet-co%C5%9Fkun-4ab76b289) veya [e-posta](mailto:sametcoskun19@hotmail.com) üzerinden ulaşabilirsiniz.
